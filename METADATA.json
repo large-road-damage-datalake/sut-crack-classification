@@ -18,7 +18,7 @@
     "task_classification": {
       "primary_task": "classification"
     },
-    "label_taxonomy_version": "road_damage_v2",
+    "label_taxonomy_version": "road_damage_v2.1",
     "source_dataset": {
       "name": "SUT-Crack",
       "doi": "10.17632/gsbmknrhkv.6",
@@ -87,7 +87,7 @@
     }
   ],
   "class_taxonomy": {
-    "version": "road_damage_v2",
+    "version": "road_damage_v2.1",
     "classes": [
       {
         "canonical_name": "class.negative",
