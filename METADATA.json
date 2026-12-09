@@ -58,7 +58,7 @@
   },
   "annotation_schema": [
     {
-      "type": "image_level_label",
+      "type": "classification",
       "description": "Image-level cracked vs non-cracked labels derived from tiled images.",
       "classes": [
         {
@@ -112,7 +112,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Image-level class for images with no target damage."
       },
       {
         "canonical_name": "crack",
@@ -134,7 +135,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Linear fracture in the pavement surface. Used when the source does not distinguish crack types."
       }
     ],
     "damage_types": [
