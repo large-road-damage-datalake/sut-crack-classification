@@ -2,7 +2,7 @@
   "samples": [
     {
       "file": "sample_01_c1_cracked.jpg",
-      "source": "D:/PhD/Datasets/classification/SUT-Crack\\cracked\\1 (481).jpg",
+      "source": "1 (481).jpg",
       "classes": [
         "cracked"
       ],
@@ -19,7 +19,7 @@
     },
     {
       "file": "sample_02_c1_non-cracked.jpg",
-      "source": "D:/PhD/Datasets/classification/SUT-Crack\\non-cracked\\2 (7548).jpg",
+      "source": "2 (7548).jpg",
       "classes": [
         "non-cracked"
       ],
@@ -36,7 +36,7 @@
     },
     {
       "file": "sample_03_c1_cracked.jpg",
-      "source": "D:/PhD/Datasets/classification/SUT-Crack\\cracked\\1 (1).jpg",
+      "source": "1 (1).jpg",
       "classes": [
         "cracked"
       ],
@@ -53,7 +53,7 @@
     },
     {
       "file": "sample_04_c1_non-cracked.jpg",
-      "source": "D:/PhD/Datasets/classification/SUT-Crack\\non-cracked\\2 (3724).jpg",
+      "source": "2 (3724).jpg",
       "classes": [
         "non-cracked"
       ],
@@ -70,7 +70,7 @@
     },
     {
       "file": "sample_05_c1_cracked.jpg",
-      "source": "D:/PhD/Datasets/classification/SUT-Crack\\cracked\\1 (1044).jpg",
+      "source": "1 (1044).jpg",
       "classes": [
         "cracked"
       ],
@@ -87,7 +87,7 @@
     },
     {
       "file": "sample_06_c1_cracked.jpg",
-      "source": "D:/PhD/Datasets/classification/SUT-Crack\\cracked\\1 (589).jpg",
+      "source": "1 (589).jpg",
       "classes": [
         "cracked"
       ],
@@ -104,7 +104,7 @@
     },
     {
       "file": "sample_07_c1_cracked.jpg",
-      "source": "D:/PhD/Datasets/classification/SUT-Crack\\cracked\\1 (668).jpg",
+      "source": "1 (668).jpg",
       "classes": [
         "cracked"
       ],
@@ -121,7 +121,7 @@
     },
     {
       "file": "sample_08_c1_non-cracked.jpg",
-      "source": "D:/PhD/Datasets/classification/SUT-Crack\\non-cracked\\2 (15570).jpg",
+      "source": "2 (15570).jpg",
       "classes": [
         "non-cracked"
       ],
@@ -138,7 +138,7 @@
     },
     {
       "file": "sample_09_c1_cracked.jpg",
-      "source": "D:/PhD/Datasets/classification/SUT-Crack\\cracked\\1 (542).jpg",
+      "source": "1 (542).jpg",
       "classes": [
         "cracked"
       ],
@@ -155,7 +155,7 @@
     },
     {
       "file": "sample_10_c1_non-cracked.jpg",
-      "source": "D:/PhD/Datasets/classification/SUT-Crack\\non-cracked\\2 (13281).jpg",
+      "source": "2 (13281).jpg",
       "classes": [
         "non-cracked"
       ],
