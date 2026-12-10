@@ -172,6 +172,21 @@
       }
     }
   },
+  "image_overlap": {
+    "n_unique_images": 0,
+    "rule": "Copies, resized copies and crops of an image in another LRDDB package count once, in the package that holds the original.",
+    "audit_date": "2026-12-10",
+    "counted_elsewhere": [
+      {
+        "dataset": "sut-crack-object-detection",
+        "n_images": 25563,
+        "relation": "crops",
+        "detail": "Patches cut from the 130 SUT-Crack photos, slightly rescaled and sharpened."
+      }
+    ],
+    "duplicate_files": 0,
+    "reused_by": []
+  },
   "geographic_coverage": {
     "countries": [
       {
